@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" fill="none">
+  <defs>
+    <filter id="glow-stats" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="amb-stats" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <linearGradient id="cymg-stats" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#00E5FF"/><stop offset="100%" stop-color="#FF3DCB"/></linearGradient>
+    <clipPath id="clip-stats"><rect width="840" height="270" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-stats)">
+    <rect width="840" height="270" rx="18" fill="#0A0C1C"/>
+    <circle cx="60" cy="30" r="140" fill="#00E5FF" opacity="0.16" filter="url(#amb-stats)"/>
+    <circle cx="780" cy="250" r="150" fill="#FF3DCB" opacity="0.18" filter="url(#amb-stats)"/>
+    <text x="420" y="135" fill="#00E5FF" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="middle">CONTRIBUTIONS · STREAK · TOP LANGUAGES (Run GitHub Action to populate live stats)</text>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="269" rx="17.5" stroke="#1A1F3D"/>
+</svg>

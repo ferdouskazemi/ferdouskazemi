@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="112" viewBox="0 0 840 112" fill="none">
+  <rect x="0.5" y="0.5" width="839" height="111" rx="17.5" fill="#0A0C1C" stroke="#1A1F3D"/>
+  <circle cx="24" cy="36" r="4.5" fill="#00E5FF"/>
+    <text x="36" y="40" fill="#00E5FF" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5">BUILDING</text>
+    <text x="24" y="70" fill="#E6E9FF" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">React &amp; Next.js web apps</text><line x1="210" y1="20" x2="210" y2="92" stroke="#1A1F3D"/><circle cx="234" cy="36" r="4.5" fill="#FF3DCB"/>
+    <text x="246" y="40" fill="#FF3DCB" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5">DESIGNING</text>
+    <text x="234" y="70" fill="#E6E9FF" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">UI/UX &amp; 3D Data Charts</text><line x1="420" y1="20" x2="420" y2="92" stroke="#1A1F3D"/><circle cx="444" cy="36" r="4.5" fill="#9D5CFF"/>
+    <text x="456" y="40" fill="#9D5CFF" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5">AUTOMATING</text>
+    <text x="444" y="70" fill="#E6E9FF" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Chrome Ext &amp; UserScripts</text><line x1="630" y1="20" x2="630" y2="92" stroke="#1A1F3D"/><circle cx="654" cy="36" r="4.5" fill="#39FF88"/>
+    <text x="666" y="40" fill="#39FF88" font-family="'JetBrains Mono', 'SF Mono', SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.5">OPEN TO</text>
+    <text x="654" y="70" fill="#E6E9FF" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Remote Front-End roles</text>
+</svg>
