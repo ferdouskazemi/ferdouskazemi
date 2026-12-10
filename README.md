@@ -52,9 +52,6 @@ I'm a **Mid-Level Front-End Developer** based in **Herat, Afghanistan**, with **
     <img src="assets/project-3.svg" width="32%" alt="Folder Structure Extractor" />
   </a>
   <br />
-  <a href="https://expoprint.io">
-    <img src="assets/project-4.svg" width="32%" alt="Expoprint" />
-  </a>
   <a href="https://www.linkedin.com/in/ferdous-kazemi/">
     <img src="assets/project-5.svg" width="32%" alt="NextGenSupplement" />
   </a>
@@ -63,7 +60,6 @@ I'm a **Mid-Level Front-End Developer** based in **Herat, Afghanistan**, with **
 <div align="center">
   <sub>
     <a href="https://taglet.io">taglet.io</a> ·
-    <a href="https://expoprint.io">expoprint.io</a> ·
     <a href="https://p.torranceherniacenter.com">p.torranceherniacenter.com</a> ·
     <a href="https://github.com/ferdouskazemi/folder-structure-extractor">folder-structure-extractor</a>
   </sub>
@@ -118,7 +114,7 @@ I'm a **Mid-Level Front-End Developer** based in **Herat, Afghanistan**, with **
   - Designed UI & UX in **Figma** and implemented production code using **TypeScript, JavaScript, React, Next.js, Redux, MapBox, Plaid, QuickBooks, and WordPress**.
 - **True Tale** *(LA, United States · 2022 – 2024)* — **Front-End Developer | WordPress Designer**
   - Built the official website (**taglet.io**) with WordPress, improved SEO performance, and integrated **HubSpot, Hotjar, Google Analytics, and GTM**.
-  - Implemented core front-end modules (**Dashboard, User Management, Sign In & Sign Up, Profile Settings**) and contributed to **expoprint.io** (Shopify) and **p.torranceherniacenter.com** (THC).
+  - Implemented core front-end modules (**Dashboard, User Management, Sign In & Sign Up, Profile Settings**) and built **p.torranceherniacenter.com** for THC.
 - **JAPCO Solutions** *(Software Outsourcing · 2023 – 2024)* — **HubSpot CMS Developer**
   - Developed custom **HubL** modules, themes, and templates for **Baierl & Partners, Antson, LegacyLift, TSEBA, and Sustainet**.
 - **100ninemarketing** *(Software Outsourcing · 2024)* — **Freelance WordPress & Shopify Developer**
